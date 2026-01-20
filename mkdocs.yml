@@ -1,0 +1,5 @@
+site_name: Documentación Mi App Web
+docs_dir: docs
+theme: readthedocs
+nav:
+  - Inicio: index.md
